@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Meet Pixel",
+    "slug": "meet-pixel",
+    "version": "1.0.0",
+    "scheme": "mypet",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.pixeleye.meetpixel",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFD1DC"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.pixeleye.meetpixel",
+      "icon": "./assets/icon.png",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "PastelPetWidget",
+              "label": "Meet Pixel & Clock",
+              "description": "Shows Pixel status, clock, date, and quick actions",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}
